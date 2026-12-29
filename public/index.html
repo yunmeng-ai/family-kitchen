@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="家常，全家的私房菜单。挑喜欢的菜，把好好吃饭变成每天的小事。">
+  <title>家常 · 全家的私房菜单</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="家常首页"><span class="brand-mark" aria-hidden="true">家</span><span class="brand-name">家常<small>FAMILY KITCHEN</small></span></a>
+    <nav class="primary-nav" aria-label="主导航">
+      <button class="nav-link active" data-view="menu">今日菜单</button>
+      <button class="nav-link" data-view="orders">家人点单<span id="pending-count" class="nav-count" hidden></span></button>
+      <button class="nav-link" data-view="manage">菜谱管理</button>
+    </nav>
+    <button class="network-button" id="network-button"><span class="status-dot"></span><span id="connection-label">连接厨房中</span><span data-icon="wifi"></span></button>
+  </header>
+  <div id="connection-banner" class="connection-banner" role="status" hidden>暂时连接不到厨房，正在重连。请确认电脑上的网站仍在运行。</div>
+  <main id="main" tabindex="-1"><div class="loading-state"><span class="brand-mark">家</span><p>打开家里的菜单…</p></div></main>
+  <footer class="site-footer"><span>一屋两人三餐四季，家常就是好滋味。</span><span>为家人下厨 · 用心吃好每一餐</span></footer>
+  <button id="mobile-cart-button" class="mobile-cart-button" hidden></button>
+  <dialog id="panel" class="panel-dialog" aria-labelledby="panel-title"></dialog>
+  <dialog id="confirm-dialog" class="confirm-dialog" aria-labelledby="confirm-title"></dialog>
+  <div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
+</body>
+</html>
